@@ -1,0 +1,7 @@
+torch>=1.13
+torchdiffeq>=0.2.3
+numpy>=1.23
+scipy>=1.9
+fastdtw>=0.3.4
+tqdm>=4.64
+loguru>=0.6
